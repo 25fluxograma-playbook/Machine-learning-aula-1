@@ -1,0 +1,27 @@
+1.  O que é Machine Learning
+
+Resposta: Significa aprendizado de máquina, é um subconjunto da inteligência artificial (IA) que capacita computadores a aprenderem e aprimorarem tarefas automaticamente com base em dados e experiências, sem programação explícita.
+
+
+2. Explique o conceito de conjunto de treinamento, conjunto de validação e 
+conjunto de teste em machine learning.
+
+Resposta: É onde o modelo “aprende” a partir dos exemplos fornecidos.
+Nele, o algoritmo ajusta seus parâmetros internos para reconhecer padrões e aprender a realizar a tarefa desejada (como classificar imagens ou prever valores).
+
+
+3. Explique como você lidaria com dados ausentes em um conjunto de dados 
+de treinamento.
+
+Resposta: Primeiro eu tentaria remover os dados ausentes para não ocupar lugar e procuraria pela a informação completa antes de inserir no código novamente. 
+
+4- O que é uma matriz de confusão e como ela é usada para avaliar o 
+desempenho de um modelo preditivo?
+
+Resposta:  É uma tabela que compara as previsões do modelo com os valores reais das classes.
+A matriz de confusão permite identificar não apenas o número total de acertos, mas também quais tipos de erros o modelo comete e serve   para avaliar o desempenho de um modelo preditivo porque ela mostra, de forma detalhada, como o modelo classificou cada exemplo em relação ao resultado real
+
+5. Em quais áreas (tais como construção civil, agricultura, saúde, manufatura, 
+entre outras) você acha mais interessante aplicar algoritmos de machine 
+learning?
+Resposta: No hospital, pois como tem muitos volumes de dados de pacientes , exames médicos  e prontuários etc, pode ajudar a realizar diagnósticos com mais rapidez e prevê epidemias.
